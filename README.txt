@@ -1,6 +1,8 @@
 MOOR WEALTH MEN'S CONFERENCE 2027 — PROTOTYPE
 ==============================================
 
+Live (GitHub Pages): https://henrimety.github.io/moorwealth-conference-prototype/
+
 Files
 -----
 index.html       Editable multi-file site.
